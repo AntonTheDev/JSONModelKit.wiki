@@ -4,19 +4,17 @@ A closure is mapped by using a custom transformer implementing the `JMTransforme
 
 ```
 {
-	'business_uuid'  	 				: 9223123456754775807,
-	'business_name'  					: 'Somewhere Epic',
-	'business_facebook_id'  	: '123456789323123',
-	'business_yelp_id'  			: '409283409238409',
+	'business_uuid'  	: 9223123456754775807,
+	'business_name'  	: 'Somewhere Epic',
+	'business_facebook_id'  : '123456789323123',
+	'business_yelp_id'  	: '409283409238409',
 }
 ```
 Let's create a mapper that parses out the values from the response which, based on the identifier, returns the closure:
 
-**JSONModelKitSocialClosureTransformer Implementation**
-
 ```
-import Foundation
-import UIKit
+Input File: JSONModelKitSocialClosureTransformer.swift
+
 
 let facebookIDKey = "facebook_id"
 let yelpIDKey     = "yelp_id"
@@ -24,37 +22,34 @@ let yelpIDKey     = "yelp_id"
 public class JSONModelKitSocialClosureTransformer : JMTransformerProtocol {
 
     public func transformValues(inputValues : Dictionary<String, Any>?) -> Any? {
+	if let facebookdentifier = inputValues![facebookIDKey] as? String {
 
-				if let facebookdentifier = inputValues![facebookIDKey] as? String {
-
-      			func routeToFacebookApp() {
-
-    						if UIApplication.sharedApplication().openURL(NSURL(string:"fb://")!) {
-       							let facebookAppLink = "fb://profile/\(facebookdentifier)"
-        						UIApplication.sharedApplication().openURL(NSURL(string: facebookAppLink)!)
-    						} else {
-        						let itunesLink = "itms://itunes.apple.com/us/app/apple-store/id284882215?mt=8"
-        						UIApplication.sharedApplication().openURL(NSURL(string: itunesLink)!)
-    						}
-						}
-
-						return routeToFacebookApp
+            func routeToFacebookApp() {
+                if UIApplication.sharedApplication().openURL(NSURL(string:"fb://")!) {
+       		    let facebookAppLink = "fb://profile/\(facebookdentifier)"
+        	    UIApplication.sharedApplication().openURL(NSURL(string: facebookAppLink)!)
+    		} else {
+        	    let itunesLink = "itms://itunes.apple.com/us/app/apple-store/id284882215?mt=8"
+        	    UIApplication.sharedApplication().openURL(NSURL(string: itunesLink)!)
+    		}
+	    }
+        
+            return routeToFacebookApp
       	}
 
         if let yelpIdentifier = inputValues![yelpIDKey] as? String {
 
-            	func routeToFacebookApp() {
+            func routeToFacebookApp() {
+                if UIApplication.sharedApplication().openURL(NSURL(string:"yelp://")!) {
+	            let yelpAppLink = "yelp:///biz/\(yelpIdentifier)"
+        	    UIApplication.sharedApplication().openURL(NSURL(string:yelpAppLink)!)
+    		} else {
+                    let itunesLink = "itms://itunes.apple.com/us/app/apple-store/id284910350?mt=8"
+                    UIApplication.sharedApplication().openURL(NSURL(string: itunesLink)!)
+   		}
+	    }
 
-	    						if UIApplication.sharedApplication().openURL(NSURL(string:"yelp://")!) {
-	        						let yelpAppLink = "yelp:///biz/\(yelpIdentifier)"
-        							UIApplication.sharedApplication().openURL(NSURL(string:yelpAppLink)!)
-    							} else {
-        							let itunesLink = "itms://itunes.apple.com/us/app/apple-store/id284910350?mt=8"
-        							UIApplication.sharedApplication().openURL(NSURL(string: itunesLink)!)
-   				 				}
-							}
-
-            	return routeToYelpApp
+            return routeToYelpApp
         }
 
         return nil
@@ -70,18 +65,18 @@ Input File: JSOModelKit/Mappings/Business.json
 {
     "uuid" : { ... },
     "name" : { ... },
-		"open" : { ... },
+    "open" : { ... },
     "routeToFacebook" : {
-			  "transformer" : "JSONModelKitSocialClosureTransformer",
+	"transformer" : "JSONModelKitSocialClosureTransformer",
         "key" : {
-					"type": "facebook_id"
-				}
+                "type": "facebook_id"
+	}
     },
     "routeToYelp" : {
-				"transformer" : "JSONModelKitSocialClosureTransformer",
-				"key" : {
-					"type": "yelp_id"
-				}
+	"transformer" : "JSONModelKitSocialClosureTransformer",
+	"key" : {
+		"type": "yelp_id"
+	}
     }
 }
 ```
