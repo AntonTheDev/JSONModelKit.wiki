@@ -1,4 +1,5 @@
-
+* [Home](https://github.com/AntonTheDev/JSONModelKit/wiki/JSONModelKit)
+* [Installation](https://github.com/AntonTheDev/JSONModelKit/wiki/Installation)
 * [Optionals](/documentation/optional_value_types.md)
 * [Non-Optionals](/documentation/non_optional_value_types.md)
 * [Collections](https://github.com/AntonTheDev/JSONModelKit/wiki/Collection-Types)
