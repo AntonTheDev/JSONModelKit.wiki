@@ -1,4 +1,3 @@
-## Collection Types
 JSONModelKit's support for mapping Dictionaries and Arrays when parsing a responses' collection values is quite easy. Let's assume in the example below that the business listing result returns an array of ratings, and we would like to store them as an Array<Int> type
 
 **Response Dictionary**
