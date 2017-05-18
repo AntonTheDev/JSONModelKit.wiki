@@ -1,6 +1,6 @@
 * [Optionals](/documentation/optional_value_types.md)
 * [Non-Optionals](/documentation/non_optional_value_types.md)
-* [Collections](/documentation/collection_types.md)
+* [Collections](https://github.com/AntonTheDev/JSONModelKit/wiki/Collection-Types)
 * [Custom Types](/documentation/complex_value_types.md)
 * [Transformer Protocol](/documentation/custom_transforms.md)
    * [Structs](/documentation/custom_transforms_struct.md)
