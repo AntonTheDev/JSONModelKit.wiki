@@ -4,8 +4,8 @@ JSONModelKit's support for mapping Dictionaries and Arrays when parsing a respon
 
 ```
 {
-    "business_uuid"		: 9223123456754776000,
-    "business_name"		: "UsTwoRestaurant",
+    "business_uuid"	: 9223123456754776000,
+    "business_name"	: "NY Restaurant",
     "business_ratings"	: [ 5, 4, 5, 4 ],
     "business_location" : {
         "longitude" : 40.7053319,
