@@ -3,7 +3,7 @@
 * [Integration]()
   * [Alamofire]()
   * [Moya]()
-  * [Debugging](https://github.com/AntonTheDev/JSONModelKit/wiki/Debug-Mode)
+  * [Debug](https://github.com/AntonTheDev/JSONModelKit/wiki/Debug-Mode)
 * [Mapping](https://github.com/AntonTheDev/JSONModelKit/wiki/Mapping)
    * [Optionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Optional-Value-Types)
    * [Non-Optionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Non-Optional-Value-Types)
