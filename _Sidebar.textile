@@ -6,7 +6,7 @@
 * [Collections](/documentation/collection_types.md)
 * [Custom Types](/documentation/complex_value_types.md)
 * [Custom Transformer](/documentation/custom_transforms.md)
-* * * * [Structs](/documentation/custom_transforms_struct.md)
+* [Structs](/documentation/custom_transforms_struct.md)
 * [Enum](/documentation/custom_transforms_enums.md)
 * [Closures](/documentation/custom_transforms_closures.md)
 * [Tuples](/documentation/custom_transforms_tuples.md)
