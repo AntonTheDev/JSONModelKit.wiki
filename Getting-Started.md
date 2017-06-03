@@ -8,7 +8,7 @@ All JSON Mappings will go into the **Model/Mappings** directory, and your Classe
 Let look as a simple mapping that defines a class below in JSON.
 
 ```swift
-Input File: JSOModelKit/Mappings/Business.json
+Input File: JSOModelKit/Model/Mappings/Business.json
 
 {
     "uuid" : {
