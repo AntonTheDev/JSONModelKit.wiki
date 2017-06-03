@@ -1,4 +1,4 @@
-Once configured per the [Installation](/documentation/installation.md) instructions, run the build script once **⌘+B**. You will see the Model folder appears within your project.
+Once configured per the [Installation](https://github.com/AntonTheDev/JSONModelKit/wiki/Installation) instructions, run the build script once **⌘+B**. You will see the Model folder appears within your project.
 
 
 All JSON Mappings will go into the **Model/Mappings** directory, and your Classes will be generated into the Model directory, then automatically added to your project during build time.
