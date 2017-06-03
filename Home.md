@@ -9,20 +9,6 @@ JSONModelKit is an API centric mapping framework that uses, JSON or Plist, mappi
 
 By reducing the focus on the model layer itself, and keeping it continuously in sync with an API response in a single place, we can now treat the model as just a "data bucket", and extend it as needed. It comes really handy when implementing MVVM as part of a project's architecture, as it basically reduces the model(s) to ingestible wrapper(s) around dictionary data.
 
-## Features
-
-- [X] Auto-Model Generation:
-    * Define model using .json or .plists
-    * Automatic import @ build time 
-- [X] [Optional](https://github.com/AntonTheDev/JSONModelKit/wiki/Optional-Value-Types) & [Non-Optionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Non-Optional-Value-Types) Property Mapping:
-	* String, Int, Double, Float, Bool, Array, Dictionary
-	* [Collection](https://github.com/AntonTheDev/JSONModelKit/wiki/Collection-Types) Types: Array, Dictionary
-        * [Custom Transformations](https://github.com/AntonTheDev/JSONModelKit/wiki/Custom-Transformations) at parse time
-        * [Structs](https://github.com/AntonTheDev/JSONModelKit/wiki/Struct-Transformations), [Enum](https://github.com/AntonTheDev/JSONModelKit/wiki/Enum-Transformations), [Closures](https://github.com/AntonTheDev/JSONModelKit/wiki/Closure-Transformations), [Tuples](https://github.com/AntonTheDev/JSONModelKit/wiki/Tuple-Transformations)
-- [X] [Nested Mapping](https://github.com/AntonTheDev/JSONModelKit/wiki/Nested-Mapping)
-- [X] [Default Values](https://github.com/AntonTheDev/JSONModelKit/wiki/Default-Values)
-- [X] Integrated Inheritance
-
 ## License
 
 *JSONModelKit is released under the MIT license. See [License](https://github.com/AntonTheDev/JSONModelKit/blob/dev/LICENSE.md) for details.*
