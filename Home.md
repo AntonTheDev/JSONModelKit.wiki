@@ -19,7 +19,6 @@ By reducing the focus on the model layer itself, and keeping it continuously in 
 	* [Collection](https://github.com/AntonTheDev/JSONModelKit/wiki/Collection-Types) Types: Array, Dictionary
         * [Custom Transformations](https://github.com/AntonTheDev/JSONModelKit/wiki/Custom-Transformations) at parse time
         * [Structs](https://github.com/AntonTheDev/JSONModelKit/wiki/Struct-Transformations), [Enum](https://github.com/AntonTheDev/JSONModelKit/wiki/Enum-Transformations), [Closures](https://github.com/AntonTheDev/JSONModelKit/wiki/Closure-Transformations), [Tuples](https://github.com/AntonTheDev/JSONModelKit/wiki/Tuple-Transformations)
-- [X] Supports Nested Types
 - [X] [Nested Mapping](https://github.com/AntonTheDev/JSONModelKit/wiki/Nested-Mapping)
 - [X] [Default Values](https://github.com/AntonTheDev/JSONModelKit/wiki/Default-Values)
 - [X] Integrated Inheritance
