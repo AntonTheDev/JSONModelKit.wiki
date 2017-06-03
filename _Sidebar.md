@@ -1,7 +1,7 @@
 * [Home](https://github.com/AntonTheDev/JSONModelKit/wiki/JSONModelKit)
 * [Installation](https://github.com/AntonTheDev/JSONModelKit/wiki/Installation)
 * [Getting Started](https://github.com/AntonTheDev/JSONModelKit/wiki/Getting-Started)
-* [Mapping](https://github.com/AntonTheDev/JSONModelKit/wiki/Mapping)
+* **Mapping**
    * [Optionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Optional-Value-Types)
    * [Non-Optionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Non-Optional-Value-Types)
    * [Collections](https://github.com/AntonTheDev/JSONModelKit/wiki/Collection-Types)
@@ -13,7 +13,7 @@
       * [Tuples](https://github.com/AntonTheDev/JSONModelKit/wiki/Tuple-Transformations)
 * [Nested Keys](https://github.com/AntonTheDev/JSONModelKit/wiki/Nested-Mapping)
 * [Default Values](https://github.com/AntonTheDev/JSONModelKit/wiki/Default-Values)
-* [Integration]()
+* **Integration**
   * [Alamofire]()
   * [Moya]()
   * [Debug](https://github.com/AntonTheDev/JSONModelKit/wiki/Debug-Mode)
