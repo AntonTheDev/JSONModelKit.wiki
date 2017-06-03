@@ -5,16 +5,16 @@ JSONModelKit's support for mapping Dictionaries and Arrays when parsing a respon
 ```
 {
     "business_uuid"	: 9223123456754776000,
-    "business_name"	: "NY Restaurant",
+    "business_name"	: "NYC Restaurant",
     "business_ratings"	: [ 5, 4, 5, 4 ],
     "business_location" : {
         "longitude" : 40.7053319,
         "latitude"  : -74.0129945
     },
-    "business_open"		: 1
+    "business_open"     : 1
 }
 ```
-First, update a model mapping for the Business object by defining setting the **type** key definition to `Array`, and adding a new **collection_subtype** key to define the subtype as `Int`.
+First, update a model mapping for the Business object by defining setting the **type** key definition to `Array`, and adding a new **subtype** key to define the subtype as `Int`.
 
 
 ```
