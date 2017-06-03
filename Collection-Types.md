@@ -14,36 +14,29 @@ JSONModelKit's support for mapping Dictionaries and Arrays when parsing a respon
     "business_open"     : 1
 }
 ```
+
+**Mapping**
+
 First, update a model mapping for the Business object by defining setting the **type** key definition to `Array`, and adding a new **subtype** key to define the subtype as `Int`.
 
-
-```
-JSON: JSONModelKit/Mappings/Business.json
-
-{
-    "uuid" : { ... },
-    "businessName" : { ... },
-    "ratings" : {
-        "key" : "ratings",
-        "type" : "Array",
-        "subtype" : "Double"
-    },
-    "metaTags" : { ... },
-    "open" : { ... }
-}
-```
-
-
-<table >
-  <tr bgcolor="#FF0000" width=400px>
-<p align="left">
-        PLIST: JSONModelKit/Mappings/Business.plist   
+<table>
+   <tr>
+        <td width=50% >
+              <b>JSON</b>: /Model/Mappings/Business.json
+        </td>
+        <td width=50%>
+              <b>PLIST</b>: /Mappings/Business.plist
+        </td>
+   </tr>
+   <tr>
+        <td width=50% align="center">
+<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/ratings_array_json_example.png?raw=true?raw=true" width="300" height="240" />
+        </td>
+        <td width=50% align="center" style="background-color: #000000">
+<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/ratings_array_example.png?raw=true?raw=true" width="460" height="174" />
+      </td >
+   </tr>
  
-</br></br>
-  <img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/ratings_array_example.png?raw=true?raw=true" width="400" height="168" />
-
-</p>
-  </tr>
 <table> 
 
 </br>
