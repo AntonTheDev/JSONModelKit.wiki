@@ -21,19 +21,19 @@ First, update a model mapping for the Business object by defining setting the **
 
 <table>
    <tr>
-        <td width=50% >
+        <td width=40% >
               <b>JSON</b>: /Model/Mappings/Business.json
         </td>
-        <td width=50%>
+        <td width=40%>
               <b>PLIST</b>: /Mappings/Business.plist
         </td>
    </tr>
    <tr>
-        <td width=50% align="center">
+        <td width=40% align="center">
 <img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/ratings_array_json_example.png?raw=true?raw=true" width="300" height="240" />
         </td>
-        <td width=50% align="center" style="background-color: #000000">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/ratings_array_example.png?raw=true?raw=true" width="460" height="174" />
+        <td width=40% align="center" style="background-color: #000000">
+<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/ratings_array_example.png?raw=true?raw=true" />
       </td >
    </tr>
  
