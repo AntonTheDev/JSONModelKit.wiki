@@ -1,9 +1,8 @@
 * [Home](https://github.com/AntonTheDev/JSONModelKit/wiki/JSONModelKit)
 * [Installation](https://github.com/AntonTheDev/JSONModelKit/wiki/Installation)
 * [Release Notes](https://github.com/AntonTheDev/JSONModelKit/wiki/Release-Notes)
-* **Contributing**
-  * [Guidelines](https://github.com/AntonTheDev/JSONModelKit/wiki/Contributing-Guidelines)
-  * [Code of Conduct](https://github.com/AntonTheDev/JSONModelKit/wiki/Code-of-Conduct)
+* [Contribution Guidelines](https://github.com/AntonTheDev/JSONModelKit/wiki/Contributing-Guidelines)
+* [Code of Conduct](https://github.com/AntonTheDev/JSONModelKit/wiki/Code-of-Conduct)
 * **Mapping**
    * [Getting Started](https://github.com/AntonTheDev/JSONModelKit/wiki/Getting-Started)
    * [Optionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Optional-Value-Types)
