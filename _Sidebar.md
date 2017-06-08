@@ -4,8 +4,8 @@
 * **Contributing**
   * [Guidelines](https://github.com/AntonTheDev/JSONModelKit/wiki/Contributing-Guidelines)
   * [Code of Conduct](https://github.com/AntonTheDev/JSONModelKit/wiki/Code-of-Conduct)
-* [Getting Started](https://github.com/AntonTheDev/JSONModelKit/wiki/Getting-Started)
 * **Mapping**
+   * [Getting Started](https://github.com/AntonTheDev/JSONModelKit/wiki/Getting-Started)
    * [Optionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Optional-Value-Types)
    * [Non-Optionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Non-Optional-Value-Types)
    * [Collections](https://github.com/AntonTheDev/JSONModelKit/wiki/Collection-Types)
