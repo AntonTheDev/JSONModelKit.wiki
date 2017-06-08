@@ -1,4 +1,5 @@
 * [Home](https://github.com/AntonTheDev/JSONModelKit/wiki/JSONModelKit)
+* [Release Notes](https://github.com/AntonTheDev/JSONModelKit/wiki/Release-Notes)
 * [Installation](https://github.com/AntonTheDev/JSONModelKit/wiki/Installation)
 * [Getting Started](https://github.com/AntonTheDev/JSONModelKit/wiki/Getting-Started)
 * **Mapping**
