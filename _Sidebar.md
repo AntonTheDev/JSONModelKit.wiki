@@ -18,3 +18,6 @@
   * [Alamofire]()
   * [Moya]()
   * [Debug](https://github.com/AntonTheDev/JSONModelKit/wiki/Debug-Mode)
+* **Open Source**
+  * [Contributing](https://github.com/AntonTheDev/JSONModelKit/wiki/Contributing-Guidelines)
+  * [Code of Conduct](https://github.com/AntonTheDev/JSONModelKit/wiki/Code-of-Conduct)
