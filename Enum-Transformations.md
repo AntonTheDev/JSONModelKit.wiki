@@ -4,9 +4,9 @@ To map enums use the `JMTransformerProtocol`. Let's look at a dictionary for a b
 
 ```
 {
-	'business_uuid'  	 	: 9223123456754775807,
-	'business_name'  		: 'NY Restaurant',
-	'business_type'			: 'Lounge'
+    'business_uuid'  	: 9223123456754775807,
+    'business_name'  	: 'NYC Restaurant',
+    'business_type'     : 'Lounge'
 }
 ```
 
@@ -49,12 +49,21 @@ public class JSONModelKitCoordinateTransformer : JMTransformerProtocol {
 
 Now that we have created a transformeer let's create some mapping for our business Object:
 
-**Business.plist**
-<br/>
-
-![alt tag](/documentation/readme_assets/enum_example_plist.png?raw=true)
-<br/>
-
+<table>
+   <tr>
+        <td width=40% ><b>JSON</b>: /Model/Mappings/Business.json</td>
+        <td width=40%><b>PLIST</b>: /Mappings/Business.plist</td>
+   </tr>
+   <tr>
+        <td width=40% align="center">
+<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/image_name.png?raw=true?raw=true" width="300" height="240" />
+        </td>
+        <td width=40% align="center" style="background-color: #000000">
+<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/enum_example_plist.png?raw=true?raw=true?raw=true" />
+      </td >
+   </tr>
+ 
+<table>
 After the creation of the mapping, perform a build **(⌘-B)**. The changes should be reflected accordingly in the internal `_Business.swift` class.
 
 
