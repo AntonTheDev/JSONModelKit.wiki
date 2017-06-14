@@ -14,8 +14,8 @@
       * [Enum](https://github.com/AntonTheDev/JSONModelKit/wiki/Enum-Transformations)
       * [Closures](https://github.com/AntonTheDev/JSONModelKit/wiki/Closure-Transformations)
       * [Tuples](https://github.com/AntonTheDev/JSONModelKit/wiki/Tuple-Transformations)
-      * [Nested Keys](https://github.com/AntonTheDev/JSONModelKit/wiki/Nested-Mapping)
-      * [Default Values](https://github.com/AntonTheDev/JSONModelKit/wiki/Default-Values)
+    * [Nested Keys](https://github.com/AntonTheDev/JSONModelKit/wiki/Nested-Mapping)
+    * [Default Values](https://github.com/AntonTheDev/JSONModelKit/wiki/Default-Values)
 * **Integration**
   * [Alamofire]()
   * [Moya]()
