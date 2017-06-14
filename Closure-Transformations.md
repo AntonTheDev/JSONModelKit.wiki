@@ -58,6 +58,20 @@ public class JSONModelKitSocialClosureTransformer : JMTransformerProtocol {
 ```
 
 Now that we have created a transformer, let's create some mapping to map our closures to an instance variable.
+<table>
+   <tr>
+        <td width=40% ><b>JSON</b>: /Model/Mappings/Business.json</td>
+        <td width=40%><b>PLIST</b>: /Mappings/Business.plist</td>
+   </tr>
+   <tr>
+        <td width=40% align="center">
+<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/image_name.png?raw=true?raw=true" width="300" height="240" />
+        </td>
+        <td width=40% align="center" style="background-color: #000000">
+<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/closure_example.png?raw=true?raw=true?raw=true" />
+      </td >
+   </tr>
+<table>
 
 ```
 Input File: JSOModelKit/Mappings/Business.json
@@ -69,17 +83,18 @@ Input File: JSOModelKit/Mappings/Business.json
     "routeToFacebook" : {
 	"transformer" : "JSONModelKitSocialClosureTransformer",
         "key" : {
-                "type": "facebook_id"
+             "type": "facebook_id"
 	}
     },
     "routeToYelp" : {
 	"transformer" : "JSONModelKitSocialClosureTransformer",
 	"key" : {
-		"type": "yelp_id"
+	     "type": "yelp_id"
 	}
     }
 }
 ```
+
 
 After the creation of the mapping, perform a build **(⌘-B)**. The changes should be reflected accordingly in the internal `_Business.swift` class.
 
