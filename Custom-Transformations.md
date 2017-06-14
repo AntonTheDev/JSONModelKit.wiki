@@ -52,20 +52,30 @@ public class FullNameValueTransformer : JMTransformerProtocol {
 }
 ```
 
-To implement the transformer as part of the model mapping, observe how the **key** property in the mapping has become an array and takes in multiple values to transform into a fullName property. To use the custom transformer created above, add the **transformer** key to the property mapping defining which trasnformer class to use.  
+To implement the transformer as part of the model mapping, observe how the **key** property in the mapping has become an array and takes in multiple values to transform into a fullName property. To use the custom transformer created above, add the **transformer** key to the property mapping defining which transformer class to use.  
 
-**User.plist**
-<br/>
-<p align="center">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/transformer_fullname_example.png?raw=true" width="400" height="156" />
-</p>
-<br/>
+
+<table>
+   <tr>
+        <td width=40% ><b>JSON</b>: /Model/Mappings/User.json</td>
+        <td width=40%><b>PLIST</b>: /Mappings/User.plist</td>
+   </tr>
+   <tr>
+        <td width=40% align="center">
+<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/image_name.png?raw=true?raw=true" width="300" height="240" />
+        </td>
+        <td width=40% align="center" style="background-color: #000000">
+<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/transformer_fullname_example.png?raw=true?raw=true?raw=true" />
+      </td >
+   </tr>
+ 
+<table>
 
 Note: The the keys defined in the property mapping correspond to the keys in the dictionary of values passed to the ` public func transformValues(inputValues : Dictionary<String, Any>?) -> Any?` method defined by the protocol.
 
 
 ### Compound Value Transformer
 
-Currently the only packaged trasnformer shipped with the framework is  the `JSONModelKitCompoundValueTransformer` which takes in a dictionary of values per `JMTransformerProtocol`, and creates a compound output value from the values passed into it.
+Currently the only packaged transformer shipped with the framework is  the `JSONModelKitCompoundValueTransformer` which takes in a dictionary of values per `JMTransformerProtocol`, and creates a compound output value from the values passed into it.
 
 There is potential for more transformers to be added in future releases.
