@@ -4,10 +4,10 @@ To map enums use the `JMTransformerProtocol`. Let's look at a dictionary for a b
 
 ```
 {
-	'business_uuid'  	: 9223123456754775807,
-	'business_name'  	: 'NYC Restaurant',
-	'business_longitude'  	: 40.7053319,
-	'business_latitude'   	: -74.0129945,
+    'business_uuid'  	 : 9223123456754775807,
+    'business_name'  	 : 'NYC Restaurant',
+    'business_longitude' : 40.7053319,
+    'business_latitude'  : -74.0129945,
 }
 ```
 
