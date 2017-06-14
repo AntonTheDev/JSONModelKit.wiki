@@ -21,12 +21,8 @@ First, update a model mapping for the Business object by defining setting the **
 
 <table>
    <tr>
-        <td width=40% >
-              <b>JSON</b>: /Model/Mappings/Business.json
-        </td>
-        <td width=40%>
-              <b>PLIST</b>: /Mappings/Business.plist
-        </td>
+        <td width=40% ><b>JSON</b>: /Model/Mappings/Business.json</td>
+        <td width=40%><b>PLIST</b>: /Mappings/Business.plist</td>
    </tr>
    <tr>
         <td width=40% align="center">
