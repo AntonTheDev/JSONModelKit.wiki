@@ -5,7 +5,7 @@ A closure is mapped by using a custom transformer implementing the `JMTransforme
 ```
 {
 	'business_uuid'  	: 9223123456754775807,
-	'business_name'  	: 'Somewhere Epic',
+	'business_name'  	: 'NYC Restaurant',
 	'business_facebook_id'  : '123456789323123',
 	'business_yelp_id'  	: '409283409238409',
 }
