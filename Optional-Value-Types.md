@@ -4,12 +4,12 @@ JSONModelKit supports mapping basic data types including `String`, `Int`, `Doubl
 
 ```
 {
-	'business_uuid'  	 	:  9223123456754775807,
-	'business_name'  		: 'UsTwo Restaurant',
-	'business_rating' 	 	:  5,
+	'business_uuid'  	:  9223123456754775807,
+	'business_name'  	: 'NYC Restaurant',
+	'business_rating' 	:  5,
 	'business_longitude'  	: 40.7053319,
 	'business_latitude'   	: -74.0129945,
-	'business_open'    		: 1
+	'business_open'    	: 1
 }
 ```
 
@@ -64,6 +64,3 @@ class Business : _Business {
 ```
 
 The external file is for custom logic, and is only generated once, and will go unchanged if there is an update to the mapping. As a developer, one can add properties, methods, and implement any protocol as needed. The internal class is only there to hold reference to the values from the response dictionary is is being passed.
-
-###Default Values
-To assign a default value definition for an optional property, follow the example found in the [Default Value Definitions](/documentation/default_values.md) section of this documentation.
