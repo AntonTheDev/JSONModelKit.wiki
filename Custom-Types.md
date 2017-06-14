@@ -24,7 +24,7 @@ Input File: JSOModelKit/Mappings/Location.json
     "longitude" : {
 	 "key"  : "longitude",
          "type" : "Double"
-    }
+    },
     "latitude"  : {
          "key"  : "latitude",
          "type" : "Double"
