@@ -4,6 +4,7 @@
 [![Platform](https://img.shields.io/badge/platform-ios%20%7C%20osx%20%7C%20tvos%20%7C%20watchos-lightgrey.svg)](https://github.com/AntonTheDev/JSONModelKit/)
 [![License](https://img.shields.io/badge/license-MIT-343434.svg)](https://github.com/AntonTheDev/JSONModelKit/)
 
+![alt tag](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/mapperkit_header.png?raw=true)
 
 JSONModelKit is an API centric mapping framework that uses, JSON or Plist, mapping files to define a model against an arbitrary dictionary. At build time, the library will generate the model files based on the definitions, and add them to the project automatically, or update any existing files.
 
