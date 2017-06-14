@@ -4,15 +4,14 @@ JSONModelKit's support for mapping complete types allows for creating object typ
 
 ```
 {
-	'business_uuid'  	 :  9223123456754775807,
-	'business_name'  	 : 'UsTwo Restaurant',
-	'business_rating' 	 :  5,
-	'business_location   :
-		{
-			'longitude' : 40.7053319,
-			'latitude'  : -74.0129945
-		},					
-	'business_open'    	 : 1
+	'business_uuid'    :  9223123456754775807,
+	'business_name'    : 'NY Restaurant',
+	'business_rating'  :  5,
+	'business_location : {
+	     'longitude' : 40.7053319,
+             'latitude'  : -74.0129945
+	},					
+	'business_open'    : 1
 }
 ```
 
@@ -22,13 +21,13 @@ First, create a model mapping for the Location object.
 Input File: JSOModelKit/Mappings/Location.json
 
 {
-		"longitude" : {
-				"key" : "longitude",
-				"type" : "Double"
-		}
-    "latitude" : {
-        "key" : "latitude",
-        "type" : "Double"
+    "longitude" : {
+	 "key"  : "longitude",
+         "type" : "Double"
+    }
+    "latitude"  : {
+         "key"  : "latitude",
+         "type" : "Double"
     }
 }
 ```
@@ -44,12 +43,11 @@ Input File: JSOModelKit/Mappings/Business.json
     "ratings" : { ... },
     "metaTags" : { ... },
     "open" : { ... }
-		"location" : {
+    "location" : {
         "key" : "business_location",
         "type" : "Location"
     },
 }
 ```
-
 
 When parsing the data for a `Business` object, JSONModelKit will create a `Location` instance, and will assign the resulting value to the location property of the `Business` instance before returning it :)
