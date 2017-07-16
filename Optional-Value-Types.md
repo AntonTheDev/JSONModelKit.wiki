@@ -4,12 +4,12 @@ JSONModelKit supports mapping basic data types including `String`, `Int`, `Doubl
 
 ```
 {
-	'business_uuid'  	: 9223123456754775807,
-	'business_name'  	: 'NYC Restaurant',
-	'business_rating' 	: 5,
-	'business_longitude'  	: 40.7053319,
-	'business_latitude'   	: -74.0129945,
-	'business_open'    	: 1
+    "business_uuid"  	: 9223123456754775807,
+    "business_name"  	: 'NYC Restaurant',
+    "business_rating" 	: 5,
+    "business_longitude": 40.7053319,
+    "business_latitude" : -74.0129945,
+    "business_open"    	: 1
 }
 ```
 
