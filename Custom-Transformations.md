@@ -8,7 +8,7 @@ public protocol JMTransformerProtocol {
 
 Transformations are great approach, especially for Date transforms by reusing the NSDateFormatter - and possibly creating attributed strings by reusing NSMutableParagraphStyles. Let's observe a response with a simple user object.
 
-**Response Dictionary**
+### Response Dictionary
 
 ```
 {
@@ -18,10 +18,10 @@ Transformations are great approach, especially for Date transforms by reusing th
 }
 ```
 
+### Custom JMTransformerProtocol
+
 Assuming the need to store the user's full name as a single property, the transformer implementation below takes in a user's first name and last name as a parsed dictionary of strings keyed according to the property mapping defined and transforms them into a single full name property value before being returned and assigned.
 
-
-**JMTransformerProtocol Implementation**
 
 ```
 let firstNameKey    = "first_name"
@@ -52,24 +52,13 @@ public class FullNameValueTransformer : JMTransformerProtocol {
 }
 ```
 
+### Mapping
 To implement the transformer as part of the model mapping, observe how the **key** property in the mapping has become an array and takes in multiple values to transform into a fullName property. To use the custom transformer created above, add the **transformer** key to the property mapping defining which transformer class to use.  
 
+##### /Model/Mappings/User.json | [PLIST Equivalent] (https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/transformer_fullname_example.png)
 
-<table>
-   <tr>
-        <td width=40% ><b>JSON</b>: /Model/Mappings/User.json</td>
-        <td width=40%><b>PLIST</b>: /Mappings/User.plist</td>
-   </tr>
-   <tr>
-        <td width=40% align="center">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/image_name.png?raw=true?raw=true" width="300" height="240" />
-        </td>
-        <td width=40% align="center" style="background-color: #000000">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/transformer_fullname_example.png?raw=true?raw=true?raw=true" />
-      </td >
-   </tr>
- 
-<table>
+```
+```
 
 Note: The the keys defined in the property mapping correspond to the keys in the dictionary of values passed to the ` public func transformValues(inputValues : Dictionary<String, Any>?) -> Any?` method defined by the protocol.
 
