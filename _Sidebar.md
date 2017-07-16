@@ -5,7 +5,7 @@
 * [Code of Conduct](https://github.com/AntonTheDev/JSONModelKit/wiki/Code-of-Conduct)
 * **Mapping**
    * [Getting Started](https://github.com/AntonTheDev/JSONModelKit/wiki/Getting-Started)
-   * [Optionals | NonOptionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Optionals-&-Non-Optionals)
+   * [Non Optionals & Optionals](https://github.com/AntonTheDev/JSONModelKit/wiki/Optionals-&-Non-Optionals)
    * [Collections](https://github.com/AntonTheDev/JSONModelKit/wiki/Collection-Types)
    * [Custom Types](https://github.com/AntonTheDev/JSONModelKit/wiki/Custom-Types)
    * [Custom Transformers](https://github.com/AntonTheDev/JSONModelKit/wiki/Custom-Transformations)
