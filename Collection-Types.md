@@ -15,9 +15,10 @@ JSONModelKit's support for mapping Dictionaries and Arrays when parsing a respon
 }
 ```
 
-### Mapping - /Model/Mappings/Business.json | [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/ratings_array_json_example.png)
-
+### Mapping
 First, update a model mapping for the Business object by defining setting the **type** key definition to `Array`, and adding a new **subtype** key to define the subtype as `Int`.
+
+##### /Model/Mappings/Business.json | [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/ratings_array_json_example.png)
 
 ```
 {
