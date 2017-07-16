@@ -31,7 +31,39 @@ After receiving the data dictionary, the next step is to model the response into
  
 <table> 
 
-For each property that JSONModelKit will generate in the final model object, define a dictionary within the plist to represent that property. For each property, at minimum, we must define a **key** and a **type** entry. The **key** maps to the value of the response dictionary, and **type** defines the Swift datatype for that property.
+For each property that JSONModelKit will generate in the final model object, define a dictionary within the mapping file to represent each property. At minimum, you must define at least a **key** and a **type** entry. The **key** maps to the value of the response dictionary, and **type** defines the Swift datatype for that property. Observe the use of a **nonoptional** property being set to true.  
+
+```
+{
+    "uuid" : {
+        "key" : "business_uuid",
+        "type" : "Double",
+        "nonoptional" : "true"
+    },
+    "name" : {
+        "key" : "business_name",
+        "type" : "String"
+    },
+    "rating" : {
+        "key" : "business_rating",
+        "subtype" : "Double"
+    },
+    "longitude" : {
+        "key" : "business_longitude",
+        "type" : "Float"
+    },
+    "latitude" : {
+        "key" : "business_latitude",
+        "type" : "Float"
+    },
+    "open" : {
+        "key" : "open",
+        "type" : "Bool"
+    }
+}
+
+```
+
 
 Now that the Model Mapping is defined and within our configured mapping folder, perform a build **(⌘-B)**. Next, navigate to the configured model output folder, and add the generated files to the project. NOTE: This only has to be done once, unless the name of the Model object changes. As a developer, one should not have to add the created files again, and they should change accordingly when the build script is run.
 
