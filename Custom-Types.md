@@ -1,6 +1,6 @@
 JSONModelKit's support for mapping complete types allows for creating object types as other objects generated. Let's assume in the example below that the business listing result returns a sub-dictionary for a location, and we would like to store it as a Location type.
 
-**Response Dictionary**
+### Response Dictionary
 
 ```
 {
@@ -14,12 +14,12 @@ JSONModelKit's support for mapping complete types allows for creating object typ
 	'business_open'    : 1
 }
 ```
+### Mapping
 
+#### /Model/Mapping/Location.json | [PLIST Equivalent]()
 First, create a model mapping for the Location object.
 
 ```
-Input File: JSOModelKit/Mappings/Location.json
-
 {
     "longitude" : {
 	 "key"  : "longitude",
@@ -34,7 +34,7 @@ Input File: JSOModelKit/Mappings/Location.json
 
 Once the model mapping for a location has generated a `Location` object, and it has been added to the project, update the Business object mapping by defining a location property typed as **Location**
 
-### Mapping /Model/Mapping/Business.json | [PLIST Equivalent]()
+#### /Model/Mapping/Business.json | [PLIST Equivalent]()
 
 ```
 {
