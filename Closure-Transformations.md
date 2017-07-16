@@ -89,6 +89,8 @@ Now that we have created a transformer, let's add a mapping definition to for th
 }
 ```
 
+### Model Output
+
 After the creation of the mapping, perform a build **(⌘-B)**. The changes should be reflected accordingly in the internal `_Business.swift` class.
 
 ```
