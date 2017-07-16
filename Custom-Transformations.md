@@ -18,7 +18,7 @@ Transformations are great approach, especially for Date transforms by reusing th
 }
 ```
 
-### Custom JMTransformerProtocol
+### JMTransformerProtocol Implementation
 
 Assuming the need to store the user's full name as a single property, the transformer implementation below takes in a user's first name and last name as a parsed dictionary of strings keyed according to the property mapping defined and transforms them into a single full name property value before being returned and assigned.
 
@@ -58,6 +58,16 @@ To implement the transformer as part of the model mapping, observe how the **key
 ##### /Model/Mappings/User.json | [PLIST Equivalent] (https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/transformer_fullname_example.png)
 
 ```
+{
+    "uuid" : { ... },
+    "fullName" : {
+	"transformer" : "FullNameValueTransformer",
+        "key" : [
+	    "first_name",
+	    "last_name"
+	]
+    }
+}
 ```
 
 Note: The the keys defined in the property mapping correspond to the keys in the dictionary of values passed to the ` public func transformValues(inputValues : Dictionary<String, Any>?) -> Any?` method defined by the protocol.
