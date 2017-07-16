@@ -27,10 +27,10 @@ Once we have defined a Coordinate struct, let's create a mapper that parses out 
 ### JMTransformerProtocol Implementation
 
 ```
-let longitudeKey    = "longitude"
-let latitudeKey     = "latitude"
+let longitudeKey    = "business_longitude"
+let latitudeKey     = "business_latitude"
 
-public class JSONModelKitCoordinateTransformer : JMTransformerProtocol {
+public class CoordinateTransformer : JMTransformerProtocol {
 
     public func transformValues(inputValues : Dictionary<String, Any>?) -> Any? {
 
@@ -53,6 +53,16 @@ Now that we have created a transformer, let's create some mapping for our busine
 ##### /Model/Mappings/Business.json | [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/struct_example_plist.png)
 
 ```
+{
+    "uuid" : { ... },
+    "fullName" : {
+	"transformer" : "CoordinateTransformer",
+        "key" : [
+	    "business_longitude",
+	    "business_latitude"
+	]
+    }
+}
 
 ```
 <table>
