@@ -1,6 +1,6 @@
 JSONModelKit supports mapping basic data types including `String`, `Int`, `Double`, `Float` and `Bool`. Let's look at a simple example for mapping basic datatypes for a `Dictionary<String, AnyObject>` response for a basic business case
 
-**Response Dictionary**
+### Response Dictionary
 
 ```
 {
@@ -13,23 +13,9 @@ JSONModelKit supports mapping basic data types including `String`, `Int`, `Doubl
 }
 ```
 
-After receiving the data dictionary, the next step is to model the response into a class and map it accordingly. Unlike other mapping frameworks, where the developer needs to model the object first prior to mapping the response, JSONModelKit takes care of generating the model by creating a plist mapping for a given model object. Let's go ahead and create a mapping for our `Business` model object, and add it to the mapping folder configured during installation.
+After receiving the data dictionary, the next step is to model the response into a class and map it accordingly. Unlike other mapping frameworks, where the developer needs to model the object first prior to mapping the response, JSONModelKit takes care of generating the model by creating a json mapping for a given model object. Let's go ahead and create a mapping for our `Business` model object, and add it to the mapping folder configured during installation.
 
-<table>
-   <tr>
-        <td width=40% ><b>JSON</b>: /Model/Mappings/Business.json</td>
-        <td width=40%><b>PLIST</b>: /Mappings/Business.plist</td>
-   </tr>
-   <tr>
-        <td width=40% align="center">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/image_name.png?raw=true?raw=true" width="300" height="240" />
-        </td>
-        <td width=40% align="center" style="background-color: #000000">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/basic data_types_business.png?raw=true?raw=true?raw=true" />
-      </td >
-   </tr>
- 
-<table> 
+### Mapping - /Model/Mappings/Business.json | [PLIST](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/basic data_types_business.png)
 
 For each property that JSONModelKit will generate in the final model object, define a dictionary within the mapping file to represent each property. At minimum, you must define at least a **key** and a **type** entry. The **key** maps to the value of the response dictionary, and **type** defines the Swift datatype for that property. .  
 
@@ -63,6 +49,9 @@ For each property that JSONModelKit will generate in the final model object, def
 }
 
 ```
+
+### Model
+
 Now that the Model Mapping is defined and within our configured mapping folder, perform a build **(⌘-B)**. Next, navigate to the configured model output folder, and add the generated files to the project. NOTE: This only has to be done once, unless the name of the Model object changes. As a developer, one should not have to add the created files again, and they should change accordingly when the build script is run.
 
 From this example we'll find there has been created an internal `_Business.swift` file, an external `Business.swift` class that extends from the latter, and a `JMInstantiator.swift`. Lets take a take a high-level look at the output.
