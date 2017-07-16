@@ -4,90 +4,84 @@ A closure is mapped by using a custom transformer implementing the `JMTransforme
 
 ```
 {
-	'business_uuid'  	: 9223123456754775807,
-	'business_name'  	: 'NYC Restaurant',
-	'business_facebook_id'  : '123456789323123',
-	'business_yelp_id'  	: '409283409238409',
+    "business_uuid"         : 9223123456754775807,
+    "business_name"         : "NYC Restaurant",
+    "business_facebook_id"  : "123456789323123",
+    "business_yelp_id"      : "409283409238409"
 }
 ```
 Let's create a mapper that parses out the values from the response which, based on the identifier, returns the closure:
 
 ```
-Input File: JSONModelKitSocialClosureTransformer.swift
-
+Input File: SocialClosureTransformer.swift
 
 let facebookIDKey = "facebook_id"
 let yelpIDKey     = "yelp_id"
 
-public class JSONModelKitSocialClosureTransformer : JMTransformerProtocol {
-
-    public func transformValues(inputValues : Dictionary<String, Any>?) -> Any? {
-	if let facebookdentifier = inputValues![facebookIDKey] as? String {
-
-            func routeToFacebookApp() {
-                if UIApplication.sharedApplication().openURL(NSURL(string:"fb://")!) {
-       		    let facebookAppLink = "fb://profile/\(facebookdentifier)"
-        	    UIApplication.sharedApplication().openURL(NSURL(string: facebookAppLink)!)
-    		} else {
-        	    let itunesLink = "itms://itunes.apple.com/us/app/apple-store/id284882215?mt=8"
-        	    UIApplication.sharedApplication().openURL(NSURL(string: itunesLink)!)
-    		}
-	    }
+public class SocialClosureTransformer : JMTransformerProtocol {
+    
+    public func transformValues(_ inputValues : Dictionary<String, Any>?) -> Any? {
         
+        if let facebookdentifier = inputValues?[facebookIDKey] as? String
+        {
+            func routeToFacebookApp()
+            {
+                if UIApplication.shared.openURL(NSURL(string:"fb://")!)
+                {
+                    let facebookAppLink = "fb://profile/\(facebookdentifier)"
+                    UIApplication.shared.openURL(NSURL(string: facebookAppLink)!)
+                }
+                else
+                {
+                    let itunesLink = "itms://itunes.apple.com/us/app/apple-store/id284882215?mt=8"
+                    UIApplication.shared.openURL(NSURL(string: itunesLink)!)
+                }
+            }
+            
             return routeToFacebookApp
-      	}
-
-        if let yelpIdentifier = inputValues![yelpIDKey] as? String {
-
-            func routeToFacebookApp() {
-                if UIApplication.sharedApplication().openURL(NSURL(string:"yelp://")!) {
-	            let yelpAppLink = "yelp:///biz/\(yelpIdentifier)"
-        	    UIApplication.sharedApplication().openURL(NSURL(string:yelpAppLink)!)
-    		} else {
+        }
+        
+        if let yelpIdentifier = inputValues![yelpIDKey] as? String
+        {
+            func routeToFacebookApp()
+            {
+                if UIApplication.sharedApplication().openURL(NSURL(string:"yelp://")!)
+                {
+                    let yelpAppLink = "yelp:///biz/\(yelpIdentifier)"
+                    UIApplication.shared.openURL(NSURL(string:yelpAppLink)!)
+                }
+                else
+                {
                     let itunesLink = "itms://itunes.apple.com/us/app/apple-store/id284910350?mt=8"
-                    UIApplication.sharedApplication().openURL(NSURL(string: itunesLink)!)
-   		}
-	    }
-
+                    UIApplication.shared.openURL(NSURL(string: itunesLink)!)
+                }
+            }
+            
             return routeToYelpApp
         }
-
+        
         return nil
     }
 }
 ```
 
-Now that we have created a transformer, let's create some mapping to map our closures to an instance variable.
-<table>
-   <tr>
-        <td width=40% ><b>JSON</b>: /Model/Mappings/Business.json</td>
-        <td width=40%><b>PLIST</b>: /Mappings/Business.plist</td>
-   </tr>
-   <tr>
-        <td width=40% align="center">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/image_name.png?raw=true?raw=true" width="300" height="240" />
-        </td>
-        <td width=40% align="center" style="background-color: #000000">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/closure_example.png?raw=true?raw=true?raw=true" />
-      </td >
-   </tr>
-<table>
+**Model/Mappings/Business.json** -- [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/closure_example.png)
+
+Now that we have created a transformer, let's add a mapping definition to for the closures as an instance variable.
 
 ```
-Input File: JSOModelKit/Mappings/Business.json
-
 {
     "uuid" : { ... },
     "name" : { ... },
     "open" : { ... },
     "routeToFacebook" : {
-	"transformer" : "JSONModelKitSocialClosureTransformer",
+	"transformer" : "SocialClosureTransformer",
         "key" : {
              "type": "facebook_id"
 	}
     },
     "routeToYelp" : {
-	"transformer" : "JSONModelKitSocialClosureTransformer",
+	"transformer" : "SocialClosureTransformer",
 	"key" : {
 	     "type": "yelp_id"
 	}
@@ -95,9 +89,7 @@ Input File: JSOModelKit/Mappings/Business.json
 }
 ```
 
-
 After the creation of the mapping, perform a build **(⌘-B)**. The changes should be reflected accordingly in the internal `_Business.swift` class.
-
 
 ```
 import Foundation
