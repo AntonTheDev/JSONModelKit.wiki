@@ -76,15 +76,15 @@ Now that we have created a transformer, let's add a mapping definition to for th
     "open" : { ... },
     "routeToFacebook" : {
 	"transformer" : "SocialClosureTransformer",
-        "key" : {
-             "type": "facebook_id"
-	}
+        "key" : [
+             "facebook_id"
+	]
     },
     "routeToYelp" : {
 	"transformer" : "SocialClosureTransformer",
-	"key" : {
-	     "type": "yelp_id"
-	}
+	"key" : [
+	     "yelp_id"
+	]
     }
 }
 ```
