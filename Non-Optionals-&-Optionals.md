@@ -50,11 +50,11 @@ For each property that JSONModelKit will generate in the final model object, def
 ```
 
 ### Model
+Run the build script once ⌘+B. and you will see that it generated the following files in the output directory. This will also be reflected in the Project structure within the Model group
 
-Now that the Model Mapping is defined and within our configured mapping folder, perform a build **(⌘-B)**. Next, navigate to the configured model output folder, and add the generated files to the project. NOTE: This only has to be done once, unless the name of the Model object changes. As a developer, one should not have to add the created files again, and they should change accordingly when the build script is run.
+NOTE: Every time a new mapping configurations is added, the following build will always be canceled by Xcode, and needs to be run again. This is due to the project file changing in the middle of a build, since a new file is added. If no new mapping is added, it will build as usual.
 
-From this example we'll find there has been created an internal `_Business.swift` file, an external `Business.swift` class that extends from the latter, and a `JMInstantiator.swift`. Lets take a take a high-level look at the output.
-
+From this example we'll find some new files in out project, an internal `_Business.swift` file, an external `Business.swift` class that extends from the latter, and a `JMInstantiator.swift`.
 
 #### /Model/Internal/_Business.swift
 
