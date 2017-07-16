@@ -17,9 +17,9 @@ After receiving the data dictionary, the next step is to model the response into
 
 ### Mapping
 
-##### Model/Mappings/Business.json  |  [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/master/documentation/readme_assets/basic%20data_types_business.png)
-
 For each property that JSONModelKit will generate in the final model object, define a dictionary within the mapping file to represent each property. At minimum, you must define at least a **key** and a **type** entry. The **key** maps to the value of the response dictionary, and **type** defines the Swift datatype for that property. .  
+
+##### Model/Mappings/Business.json  |  [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/master/documentation/readme_assets/basic%20data_types_business.png)
 
 ```
 {
