@@ -46,7 +46,7 @@ public class SocialClosureTransformer : JMTransformerProtocol {
             
             func routeToFacebookApp() {
                 
-                if UIApplication.sharedApplication().openURL(NSURL(string:"yelp://")!)
+                if UIApplication.shared.openURL(NSURL(string:"yelp://")!)
                 {
                     let yelpAppLink = "\(yelpURL)\(yelpIdentifier)"
                     UIApplication.shared.openURL(NSURL(string:yelpAppLink)!)
