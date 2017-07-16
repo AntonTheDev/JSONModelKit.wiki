@@ -1,4 +1,4 @@
-* [Home](https://github.com/AntonTheDev/JSONModelKit/wiki/JSONModelKit)
+* [Home](https://github.com/AntonTheDev/JSONModelKit/wiki)
 * [Installation](https://github.com/AntonTheDev/JSONModelKit/wiki/Installation)
 * [Release Notes](https://github.com/AntonTheDev/JSONModelKit/wiki/Release-Notes)
 * [Contribution Guidelines](https://github.com/AntonTheDev/JSONModelKit/wiki/Contributing-Guidelines)
