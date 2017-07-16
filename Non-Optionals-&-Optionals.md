@@ -15,7 +15,7 @@ JSONModelKit supports mapping basic data types including `String`, `Int`, `Doubl
 
 After receiving the data dictionary, the next step is to model the response into a class and map it accordingly. Unlike other mapping frameworks, where the developer needs to model the object first prior to mapping the response, JSONModelKit takes care of generating the model by creating a json mapping for a given model object. Let's go ahead and create a mapping for our `Business` model object, and add it to the mapping folder configured during installation.
 
-### Mapping - Model/Mappings/Business.json  |  [PLIST](https://github.com/AntonTheDev/JSONModelKit/blob/master/documentation/readme_assets/basic%20data_types_business.png)
+### Mapping - Model/Mappings/Business.json  |  [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/master/documentation/readme_assets/basic%20data_types_business.png)
 
 For each property that JSONModelKit will generate in the final model object, define a dictionary within the mapping file to represent each property. At minimum, you must define at least a **key** and a **type** entry. The **key** maps to the value of the response dictionary, and **type** defines the Swift datatype for that property. .  
 
