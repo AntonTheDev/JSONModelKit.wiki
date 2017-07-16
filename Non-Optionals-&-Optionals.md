@@ -57,7 +57,7 @@ Now that the Model Mapping is defined and within our configured mapping folder, 
 From this example we'll find there has been created an internal `_Business.swift` file, an external `Business.swift` class that extends from the latter, and a `JMInstantiator.swift`. Lets take a take a high-level look at the output.
 
 
-**_Business.swift**
+#### _Business.swift
 <br/>
 
 ```
@@ -83,7 +83,7 @@ The internal file is where all the magic happens. At a high level, it provides a
 
 Observe the use of a **nonoptional** property being set to true in the mapping. Once the script has updated the internal file, the uuid property will be a non-optional property, and been added to the required initializer as an input parameter. In the case that the response dictionary does not contain a value for the uuid, the fail-able initializer will return nil.
 
-**Business.swift**
+#### Business.swift
 <br/>
 
 ```
