@@ -1,6 +1,6 @@
 A closure is mapped by using a custom transformer implementing the `JMTransformerProtocol`. Let's look at a dictionary for a business object, and see how we can map a function/closure.
 
-**Response Dictionary**
+### Response Dictionary
 
 ```
 {
@@ -65,7 +65,7 @@ public class SocialClosureTransformer : JMTransformerProtocol {
 }
 ```
 
-**Model/Mappings/Business.json** -- [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/closure_example.png)
+### Mapping - Model/Mappings/Business.json | [PLIST](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/closure_example.png)
 
 Now that we have created a transformer, let's add a mapping definition to for the closures as an instance variable.
 
