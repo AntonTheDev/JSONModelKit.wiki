@@ -1,6 +1,6 @@
 To map enums use the `JMTransformerProtocol`. Let's look at a dictionary for a business object, and see how we can map an enum to represent a struct for the coordinates:
 
-**Response Dictionary**
+### Response Dictionary
 
 ```
 {
@@ -13,7 +13,7 @@ To map enums use the `JMTransformerProtocol`. Let's look at a dictionary for a b
 
 Unlike the model objects, JSONModelKit does not autogenerate structs, due to the lack of inheritance. Structs would be un-customizable if it did, and would prevent the developer from using the many features Swift offers with structs. For the purposes of this example, let assume that we created a struct to represent the coordinates for our custom Business Object.
 
-**Struct Definition**
+### Struct Definition
 
 ```
 struct Coordinate {
@@ -24,7 +24,7 @@ struct Coordinate {
 
 Once we have defined a Coordinate struct, let's create a mapper that parses out the values from the response and return the value of Coordinate type.
 
-**JSONModelKitCoordinateTransformer Implementation**
+### JMTransformerProtocol Implementation
 
 ```
 let longitudeKey    = "longitude"
@@ -46,8 +46,15 @@ public class JSONModelKitCoordinateTransformer : JMTransformerProtocol {
     }
 }
 ```
+### Mapping 
 
 Now that we have created a transformer, let's create some mapping for our business Object:
+
+##### /Model/Mappings/Business.json | [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/struct_example_plist.png)
+
+```
+
+```
 <table>
    <tr>
         <td width=40% ><b>JSON</b>: /Model/Mappings/Business.json</td>
@@ -63,6 +70,7 @@ Now that we have created a transformer, let's create some mapping for our busine
    </tr>
  
 <table> 
+### Model
 
 After the creation of the mapping, perform a build **(⌘-B)**. The changes should be reflected accordingly in the internal `_Business.swift` class.
 
