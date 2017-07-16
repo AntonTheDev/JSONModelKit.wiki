@@ -34,10 +34,10 @@ public class CoordinateTransformer : JMTransformerProtocol {
 
     public func transformValues(inputValues : Dictionary<String, Any>?) -> Any? {
 
-        if let coordinateDictionary = inputValues as? Dictionary<String, Double> {
-            if let unwrappedLongitude = coordinateDictionary[longitudeKey] {
-                if let unwrappedLatitude = coordinateDictionary[latitudeKey] {
-                    return Coordinate(longitude : unwrappedLongitude, latitude : unwrappedLatitude)
+        if let coordinateDictionary = inputValues as? Dictionary<String, Double>,
+           let longitude = coordinateDictionary[longitudeKey], 
+           let latitude = coordinateDictionary[latitudeKey] {
+                    return Coordinate(longitude : longitude, latitude : latitude)
                 }
             }
         }
@@ -57,6 +57,7 @@ Now that we have created a transformer, let's create some mapping for our busine
     "uuid" : { ... },
     "fullName" : {
 	"transformer" : "CoordinateTransformer",
+        "type" : "Coordinate",
         "key" : [
 	    "business_longitude",
 	    "business_latitude"
@@ -65,25 +66,10 @@ Now that we have created a transformer, let's create some mapping for our busine
 }
 
 ```
-<table>
-   <tr>
-        <td width=40% ><b>JSON</b>: /Model/Mappings/Business.json</td>
-        <td width=40%><b>PLIST</b>: /Mappings/Business.plist</td>
-   </tr>
-   <tr>
-        <td width=40% align="center">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/image_name.png?raw=true?raw=true" width="300" height="240" />
-        </td>
-        <td width=40% align="center" style="background-color: #000000">
-<img align="center"  src="https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/struct_example_plist.png?raw=true?raw=true?raw=true" />
-      </td >
-   </tr>
  
-<table> 
 ### Model
 
 After the creation of the mapping, perform a build **(⌘-B)**. The changes should be reflected accordingly in the internal `_Business.swift` class.
-
 
 ```
 import Foundation
