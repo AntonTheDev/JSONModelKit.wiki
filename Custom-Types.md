@@ -34,9 +34,9 @@ Input File: JSOModelKit/Mappings/Location.json
 
 Once the model mapping for a location has generated a `Location` object, and it has been added to the project, update the Business object mapping by defining a location property typed as **Location**
 
-```
-Input File: JSOModelKit/Mappings/Business.json
+### Mapping /Model/Mapping/Business.json | [PLIST Equivalent]()
 
+```
 {
     "uuid" : { ... },
     "businessName" : { ... },
