@@ -18,8 +18,19 @@ JSONModelKit's support for mapping Dictionaries and Arrays when parsing a respon
 ### Mapping - /Model/Mappings/Business.json | [PLIST Equivalent](https://github.com/AntonTheDev/JSONModelKit/blob/dev/documentation/readme_assets/ratings_array_json_example.png)
 
 First, update a model mapping for the Business object by defining setting the **type** key definition to `Array`, and adding a new **subtype** key to define the subtype as `Int`.
-```
 
+```
+{
+    "uuid" : { ... },
+    "businessName" : { ... },
+    "ratings" : {
+        "key" : "ratings",
+        "type" : "Array",
+        "subtype" : "Double"
+    },
+    "metaTags" : { ... },
+    "open" : { ... }
+}
 ```
 
 When parsing the data for a `Business` object, JSONModelKit will create a parsed ratings `Array<Double>`, and will assign the resulting value to the ratings property of the `Business` instance before returning it.
