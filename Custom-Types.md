@@ -16,7 +16,7 @@ JSONModelKit's support for mapping complete types allows for creating object typ
 ```
 ### Mapping
 
-#### /Model/Mapping/Location.json | [PLIST Equivalent]()
+##### /Model/Mapping/Location.json | [PLIST Equivalent]()
 First, create a model mapping for the Location object.
 
 ```
@@ -34,7 +34,7 @@ First, create a model mapping for the Location object.
 
 Once the model mapping for a location has generated a `Location` object, and it has been added to the project, update the Business object mapping by defining a location property typed as **Location**
 
-#### /Model/Mapping/Business.json | [PLIST Equivalent]()
+##### /Model/Mapping/Business.json | [PLIST Equivalent]()
 
 ```
 {
