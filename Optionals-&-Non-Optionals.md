@@ -31,7 +31,7 @@ After receiving the data dictionary, the next step is to model the response into
  
 <table> 
 
-For each property that JSONModelKit will generate in the final model object, define a dictionary within the mapping file to represent each property. At minimum, you must define at least a **key** and a **type** entry. The **key** maps to the value of the response dictionary, and **type** defines the Swift datatype for that property. Observe the use of a **nonoptional** property being set to true.  
+For each property that JSONModelKit will generate in the final model object, define a dictionary within the mapping file to represent each property. At minimum, you must define at least a **key** and a **type** entry. The **key** maps to the value of the response dictionary, and **type** defines the Swift datatype for that property. .  
 
 ```
 {
@@ -63,8 +63,6 @@ For each property that JSONModelKit will generate in the final model object, def
 }
 
 ```
-
-
 Now that the Model Mapping is defined and within our configured mapping folder, perform a build **(⌘-B)**. Next, navigate to the configured model output folder, and add the generated files to the project. NOTE: This only has to be done once, unless the name of the Model object changes. As a developer, one should not have to add the created files again, and they should change accordingly when the build script is run.
 
 From this example we'll find there has been created an internal `_Business.swift` file, an external `Business.swift` class that extends from the latter, and a `JMInstantiator.swift`. Lets take a take a high-level look at the output.
@@ -92,7 +90,9 @@ class _Business {
 }
 ```
 
-The internal file is where all the magic happens. At a high level, it provides a required initializer, and a [Fail-able Initializer](https://developer.apple.com/swift/blog/?id=17) which takes in a `Dictionary<String, AnyObject>` to be parsed. In the case that the parsing fails, the fail-able initializer will return nil. In the case where all of the properties are optional, and there are missing values in the response, the fail-able initializer will return an instance with the missing values accordingly.
+The internal file is where all the magic happens. At a high level, it provides a required initializer, and a [Fail-able Initializer](https://developer.apple.com/swift/blog/?id=17) which takes in a `Dictionary<String, AnyObject>` to be parsed. 
+
+Observe the use of a **nonoptional** property being set to true in the mapping. Once the script has updated the internal file, the uuid property will be a non-optional property, and been added to the required initializer as an input parameter. In the case that the response dictionary does not contain a value for the uuid, the fail-able initializer will return nil.
 
 **Business.swift**
 <br/>
